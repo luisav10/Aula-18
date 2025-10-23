@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    background-color: rgb(237, 237, 237);
+}
+#infoheader{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 25px;
+    background-color: #4d759a;
+}
+#infoheader img{
+    width: 25px;
+}
+#infoheader p{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#destinos{
+    display: flex;
+
+}
+.japao{
+    width: 250px;
+    height: 350px;
+    background-image: url(https://images.pexels.com/photos/3408353/pexels-photo-3408353.jpeg);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -webkit-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -moz-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    
+    /* tranição suave */
+    transition: all 1s ease-in-out;
+}
+.japao:hover{
+    border: solid #073763 3px;
+    background-image: url(https://wallpaperbat.com/img/405241-japan-phone-wallpaper-top-free-japan-phone-background.jpg);
+    background-size: 100% 100%;
+
+    /* animações de transformação */
+    transform: scale(1.1);
+    
+}
+#info{
+    display: flex;
+    flex-direction: column;
+    margin-top: 260px;
+    align-items: flex-start;
+    
+}
+#info h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#info h4{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.china{
+    width: 250px;
+    height: 350px;
+    background-image: url(https://applescoop.org/image/wallpapers/iphone/neon-japanese-chinese-city-lights-rushing-traffic-21-09-2024-1726955556-hd-wallpaper.jpg);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -webkit-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -moz-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    transition: all 1s ease-in-out;
+}
+.china:hover{
+    border: solid #073763 3px;
+    background-image: url(https://images.pexels.com/photos/25275772/pexels-photo-25275772.jpeg?cs=srgb&dl=pexels-limoo-3859717-25275772.jpg&fm=jpg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+}
+.coreia{
+    width: 250px;
+    height: 350px;
+    background-image: url(https://e1.pxfuel.com/desktop-wallpaper/574/734/desktop-wallpaper-aesthetic-seoul-korea-city-aesthetic-aesthetic-korea-1080x1350-for-your-mobile-tablet-aesthetic-blue-korean.jpg);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -webkit-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -moz-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    transition: all 1s ease-in-out;
+}
+.coreia:hover{
+    border: solid #073763 3px;
+    background-image: url(https://wallpapers.com/images/hd/south-korea-1600-x-2404-background-2aa99fpbpkrjn3b0.jpg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+}
+.tailandia{
+    width: 250px;
+    height: 350px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSo5PWbZ9E7lMlyI4no9mFJ_RHLkn5dK-06g&s);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -webkit-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -moz-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    transition: all 1s ease-in-out;
+}
+.tailandia:hover{
+    border: solid #073763 3px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScNGBa_HK1bxjQ-u4RdEBad-tXms7GETJslg&s);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+}
+.vietna{
+    width: 250px;
+    height: 350px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScIDrSwUUxUs-yjMrxKU2TQXspYn8BzKg71A&s);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -webkit-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -moz-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    transition: all 1s ease-in-out;
+}
+.vietna:hover{
+    border: solid #073763 3px;
+    background-image: url(https://wallpapercat.com/w/full/9/8/e/719673-1080x1920-mobile-full-hd-hanoi-vietnam-background-image.jpg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+}
+.russia{
+    width: 250px;
+    height: 350px;
+    background-image: url(https://i.pinimg.com/736x/58/0f/62/580f62ed65daf22d400960d32f429b72.jpg);
+    background-size: 100% 100%;
+    color: white;
+    margin: 100px auto;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -webkit-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    -moz-box-shadow: -2px 2px 34px -5px rgba(0,0,0,0.21);
+    transition: all 1s ease-in-out;
+}
+.russia:hover{
+    border: solid #073763 3px;
+    background-image: url(https://wallpapercave.com/wp/wp11160487.jpg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+}
